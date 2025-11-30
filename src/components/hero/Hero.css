@@ -1,0 +1,31 @@
+.hero-bg {
+  background: linear-gradient(135deg, 
+    rgba(75, 196, 217, 0.15) 0%,
+    rgba(75, 196, 217, 0.05) 50%,
+    transparent 100%
+  );
+  animation: gradientShift 20s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(-10%) translateY(-10%); }
+}
+
+.particle {
+  position: absolute;
+  background: radial-gradient(circle, #4BC4D9 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: float 20s infinite linear;
+}
+
+.particle-1 { width: 400px; height: 400px; top: 10%; left: 10%; animation-duration: 25s; }
+.particle-2 { width: 600px; height: 600px; top: 50%; right: 10%; animation-duration: 30s; animation-delay: -10s; }
+.particle-3 { width: 300px; height: 300px; bottom: 20%; left: 20%; animation-duration: 22s; animation-delay: -5s; }
+.particle-4 { width: 500px; height: 500px; bottom: 10%; right: 30%; animation-duration: 28s; animation-delay: -15s; }
+
+@keyframes float {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  100% { transform: translate(100px, -100px) rotate(360deg); }
+}

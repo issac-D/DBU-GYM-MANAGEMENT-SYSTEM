@@ -1,0 +1,100 @@
+/* Light Mode */
+.theme-light,
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+    --nav-bg: rgba(255, 255, 255, 0.90);     /* Navbar background */
+  --nav-border: #e2e8f0;
+  --nav-text: #1e293b;                    /* Links, logo text */
+  --nav-text-secondary: #64748b;
+  --nav-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --pricing-bg: #ffffff;
+  --pricing-border: #e2e8f0;
+  --pricing-text: #1e293b;
+  --pricing-muted: #64748b;
+  --pricing-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --pricing-popular-bg: linear-gradient(135deg, #4BC4D9, #3ab0c9);
+  --pricing-popular-text: white;
+  --instructor-card-bg: #ffffff;
+  --instructor-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --instructor-hover-shadow: 0 20px 50px rgba(75, 196, 217, 0.3);
+  --footer-bg: #f8fafc;
+  --footer-text: #64748b;
+  --footer-link-hover: #4BC4D9;
+--testimonial-bg: #ffffff;
+  --testimonial-text: #1e293b;
+  --testimonial-name: #0f172a;
+  --testimonial-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
+  --testimonial-hover-shadow: 0 25px 70px rgba(75, 196, 217, 0.3);
+
+  --contact-form-bg: rgba(255, 255, 255, 0.75);
+  --contact-input-bg: #f8fafc;
+  --contact-input-border: #e2e8f0;
+  --contact-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+
+  --facility-card-bg: rgba(255, 255, 255, 0.85);
+  --facility-overlay: rgba(75, 196, 217, 0.15);
+  --facility-text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+
+  --modal-bg: rgba(255, 255, 255, 0.95);
+  --modal-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+  --input-bg: #f8fafc;
+  --input-border: #e2e8f0;
+}
+
+/* Dark Mode */
+.theme-dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-color: #334155;
+    --nav-bg: rgba(15, 23, 42, 0.95);        /* Dark slate */
+  --nav-border: #334155;
+  --nav-text: #f1f5f9;
+  --nav-text-secondary: #94a3b8;
+  --nav-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --pricing-bg: #1e293b;
+  --pricing-border: #334155;
+  --pricing-text: #f1f5f9;
+  --pricing-muted: #94a3b8;
+  --pricing-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --pricing-popular-bg: linear-gradient(135deg, #4BC4D9, #3ab0c9);
+  --pricing-popular-text: white;
+  --instructor-card-bg: #1e293b;
+  --instructor-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --instructor-hover-shadow: 0 20px 50px rgba(75, 196, 217, 0.5);
+  --footer-bg: #0f172a;
+  --footer-text: #94a3b8;
+  --footer-link-hover: #5cd4ea;
+  --testimonial-bg: #1e293b;
+  --testimonial-text: #e2e8f0;
+  --testimonial-name: #f1f5f9;
+  --testimonial-shadow: 0 15px 45px rgba(0, 0, 0, 0.7);
+  --testimonial-hover-shadow: 0 25px 70px rgba(75, 196, 217, 0.6);
+
+  --contact-form-bg: rgba(30, 41, 59, 0.85);
+  --contact-input-bg: #1e293b;
+  --contact-input-border: #334155;
+  --contact-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+
+  --facility-card-bg: rgba(30, 41, 59, 0.9);
+  --facility-overlay: rgba(75, 196, 217, 0.25);
+  --facility-text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8);
+
+  --modal-bg: rgba(15, 23, 42, 0.98);
+  --modal-shadow: 0 25px 80px rgba(0, 0, 0, 0.9);
+  --input-bg: #1e293b;
+  --input-border: #334155;
+}
+
+/* Utility classes used everywhere */
+.bg-primary   { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.border-color { border-color: var(--border-color); }
+

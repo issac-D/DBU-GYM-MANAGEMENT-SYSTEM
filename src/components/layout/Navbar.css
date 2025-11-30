@@ -1,0 +1,11 @@
+/* Critical fixes for gradient text & glow */
+.bg-clip-text {
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Login button glow on hover */
+.hover\:shadow-brand-500\/60:hover {
+  box-shadow: 0 0 40px rgba(75, 196, 217, 0.6);
+}

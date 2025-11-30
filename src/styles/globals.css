@@ -1,0 +1,13 @@
+:root {
+  /* Light theme navigation colors */
+  --nav-foreground: 222 84% 4.9%; /* Dark color for light mode */
+  
+  /* Your existing brand colors */
+  --brand-500: 192 70% 45%; /* Adjust as needed */
+  --brand-700: 192 70% 35%; /* Adjust as needed */
+}
+
+[data-theme="dark"] {
+  /* Dark theme navigation colors */
+  --nav-foreground: 210 40% 98%; /* Light color for dark mode */
+}
